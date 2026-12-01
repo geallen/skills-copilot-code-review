@@ -30,6 +30,9 @@
   --error-light: #ffebee;
   --info: #0c5460;
   --info-light: #d1ecf1;
+
+  /* Announcement color */
+  --announcement: #4caf50;
 }
 
 * {
@@ -286,7 +289,7 @@ section h3 {
   text-transform: uppercase;
   border: none;
 }
-
+  color: var(--primary-text);
 button {
   background-color: var(--primary);
   color: white;
@@ -663,4 +666,12 @@ footer {
 
 #logout-button:hover {
   background-color: rgba(255, 255, 255, 0.3);
+}
+
+.announcement-banner {
+  background-color: var(--announcement);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
 }
